@@ -1,0 +1,7 @@
+import streamlit as st
+import os
+
+if os.path.isfile("logo.png"):
+    st.sidebar.image("logo.png", width=180)
+else:
+    st.sidebar.info("Logo not available")
