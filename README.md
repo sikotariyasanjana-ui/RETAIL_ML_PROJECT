@@ -48,7 +48,7 @@ Retail_ML_Project/
 ### Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Retail_ML_Project.git
+git clone https://github.com/sikotariyasanjana-ui/Retail_ML_Project
 cd Retail_ML_Project
 ```
 
@@ -169,7 +169,7 @@ git init
 git add .
 git commit -m "Initial commit"
 git branch -M main
-git remote add origin https://github.com/sikotariyasanjana-ui/RETAIL_ML_PROJECT
+git remote add origin https://github.com/sikotariyasanjana-ui/Retail_ML_Project
 git push -u origin main
 ```
 
