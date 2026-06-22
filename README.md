@@ -169,7 +169,7 @@ git init
 git add .
 git commit -m "Initial commit"
 git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/Retail_ML_Project.git
+git remote add origin https://github.com/sikotariyasanjana-ui/RETAIL_ML_PROJECT
 git push -u origin main
 ```
 
